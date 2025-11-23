@@ -1,0 +1,88 @@
+body {
+    background-image: url("background.png");
+    background-size: cover;
+    height: 100vh;
+    font-family: 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #000000;
+    text-align: center;
+    margin: 24px;
+}
+
+.container {
+    display: block;
+    background-color: #FFFFFF;
+    min-width: 380px;
+    max-width: 600px;
+    margin: auto;
+    padding: 24px;
+    border: 1px solid #00000010;
+    border-radius: 16px;
+    box-shadow: 0px 4px 2px -2px #00000008
+}
+
+#symbol {
+    width: 48px;
+    height: 48px;
+    margin-right: 4px;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 48px;
+    font-weight: 400;
+    letter-spacing: -.5;
+    margin: 0px;
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: min-content;
+    padding-bottom: 8px;
+}
+
+#count-el {
+    font-size: 56px;
+    line-height: 64px;
+    letter-spacing: -1;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+#save-el {
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0;
+    font-weight: 400;
+    margin-top: 24px;
+    margin-bottom: 0;
+    text-align: left;
+}
+
+button {
+    display: block;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0;
+    font-weight: 600;
+    height: 56px;
+    width: 100%;
+    border-radius: 56px;
+}
+
+#add-btn {
+    background: #4C64D9;
+    border: none;
+    color: #FFFFFF;
+    margin-bottom: 16px;
+    box-shadow: 0px 4px 2px -2px #00000008;
+}
+
+#save-btn {
+    background: none;
+    border: 1px solid #4C64D9;
+    color: #4C64D9;
+}
+
